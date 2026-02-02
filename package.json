@@ -1,0 +1,14 @@
+{
+  "name": "mfe-mono",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n home,host \"yarn workspace home dev\" \"yarn workspace host dev\"",
+    "build": "yarn workspaces run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
